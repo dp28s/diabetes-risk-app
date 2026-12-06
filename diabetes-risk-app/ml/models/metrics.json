@@ -1,0 +1,191 @@
+{
+  "trained_at": "2026-11-15T09:47:57.252738+00:00",
+  "dataset": "Pima Indians Diabetes (768 rows, adult women of Pima heritage)",
+  "test_size": 154,
+  "selected": "random_forest",
+  "cv_f1_train": {
+    "logistic_regression": 0.6723854281128022,
+    "random_forest": 0.6901220355093137
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "threshold": 0.5,
+      "precision": 0.6031746031746031,
+      "recall": 0.7037037037037037,
+      "f1": 0.6495726495726496,
+      "confusion_matrix": [
+        [
+          75,
+          25
+        ],
+        [
+          16,
+          38
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.8241758241758241,
+          "recall": 0.75,
+          "f1-score": 0.7853403141361257,
+          "support": 100.0
+        },
+        "1": {
+          "precision": 0.6031746031746031,
+          "recall": 0.7037037037037037,
+          "f1-score": 0.6495726495726496,
+          "support": 54.0
+        },
+        "accuracy": 0.7337662337662337,
+        "macro avg": {
+          "precision": 0.7136752136752136,
+          "recall": 0.7268518518518519,
+          "f1-score": 0.7174564818543876,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7466818895390324,
+          "recall": 0.7337662337662337,
+          "f1-score": 0.737733470717764,
+          "support": 154.0
+        }
+      }
+    },
+    "random_forest": {
+      "threshold": 0.5,
+      "precision": 0.6229508196721312,
+      "recall": 0.7037037037037037,
+      "f1": 0.6608695652173913,
+      "confusion_matrix": [
+        [
+          77,
+          23
+        ],
+        [
+          16,
+          38
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.8279569892473119,
+          "recall": 0.77,
+          "f1-score": 0.7979274611398963,
+          "support": 100.0
+        },
+        "1": {
+          "precision": 0.6229508196721312,
+          "recall": 0.7037037037037037,
+          "f1-score": 0.6608695652173913,
+          "support": 54.0
+        },
+        "accuracy": 0.7467532467532467,
+        "macro avg": {
+          "precision": 0.7254539044597215,
+          "recall": 0.7368518518518519,
+          "f1-score": 0.7293985131786438,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7560717090066641,
+          "recall": 0.7467532467532467,
+          "f1-score": 0.7498681989333036,
+          "support": 154.0
+        }
+      }
+    }
+  },
+  "test_metrics_at_app_threshold": {
+    "logistic_regression": {
+      "threshold": 0.33,
+      "precision": 0.5517241379310345,
+      "recall": 0.8888888888888888,
+      "f1": 0.6808510638297872,
+      "confusion_matrix": [
+        [
+          61,
+          39
+        ],
+        [
+          6,
+          48
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.9104477611940298,
+          "recall": 0.61,
+          "f1-score": 0.7305389221556886,
+          "support": 100.0
+        },
+        "1": {
+          "precision": 0.5517241379310345,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.6808510638297872,
+          "support": 54.0
+        },
+        "accuracy": 0.7077922077922078,
+        "macro avg": {
+          "precision": 0.7310859495625321,
+          "recall": 0.7494444444444444,
+          "f1-score": 0.7056949929927379,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7846615556342782,
+          "recall": 0.7077922077922078,
+          "f1-score": 0.7131159068985544,
+          "support": 154.0
+        }
+      }
+    },
+    "random_forest": {
+      "threshold": 0.33,
+      "precision": 0.5465116279069767,
+      "recall": 0.8703703703703703,
+      "f1": 0.6714285714285714,
+      "confusion_matrix": [
+        [
+          61,
+          39
+        ],
+        [
+          7,
+          47
+        ]
+      ],
+      "report": {
+        "0": {
+          "precision": 0.8970588235294118,
+          "recall": 0.61,
+          "f1-score": 0.7261904761904762,
+          "support": 100.0
+        },
+        "1": {
+          "precision": 0.5465116279069767,
+          "recall": 0.8703703703703703,
+          "f1-score": 0.6714285714285714,
+          "support": 54.0
+        },
+        "accuracy": 0.7012987012987013,
+        "macro avg": {
+          "precision": 0.7217852257181943,
+          "recall": 0.7401851851851852,
+          "f1-score": 0.6988095238095238,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.774139677012454,
+          "recall": 0.7012987012987013,
+          "f1-score": 0.7069882498453927,
+          "support": 154.0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Small dataset; only adult females of Pima Indian heritage.",
+    "Not clinically validated; educational estimate only.",
+    "Zeros in glucose/BP/skin/insulin/BMI treated as missing; insulin and skin thickness have many missing values."
+  ]
+}
